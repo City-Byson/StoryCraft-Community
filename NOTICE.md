@@ -1,11 +1,9 @@
 # Rights and scope · 权利与范围
 
-Copyright © 2026 CITY BYSON PTY LTD. All rights reserved.
+Copyright © 2026–2027 CITY BYSON PTY LTD.
 
-This standalone community preparation collection contains newly prepared, high-level educational and collaboration materials. It is not a copy or distribution of the proprietary StoryCraft application.
+The repository-maintained educational documents, creative templates and original written examples in this community collection are offered under [Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)](https://creativecommons.org/licenses/by-nc/4.0/), as described in [LICENSE.md](LICENSE.md).
 
-No open-source or open-content license is granted by this notice. Public availability, if approved, is not itself permission to redistribute, commercially use or relicense materials beyond applicable law and platform terms. Rights to contributed third-party material remain with their respective rights holders.
+This standalone collection is not a distribution of the commercial StoryCraft application, its source code, proprietary protocol implementation or executable tools. No license to those materials or to trademarks is granted here. Rights in separately identified third-party materials remain with their respective holders. Commercial permissions beyond the license require separate authorization from the relevant rights holder.
 
-Do not submit or redistribute material you are not authorized to share. Contact the project maintainers for collaboration, permissions or licensing questions.
-
-本仓独立于原商业应用，不包含其私有源码历史、账号、客户资料或生产环境配置。本通知不授予新的开源或开放内容许可。公开范围与许可方案须由权利人明确批准。
+本仓为独立的创作交流资料集合。原创文档、模板和文字示例采用 CC BY-NC 4.0；原商业软件、专有协议具体实现、工具、商标及第三方权利不在此次许可授权范围。请提交前核实权利、隐私及授权，商业合作与另行授权请联系维护者。

@@ -6,7 +6,7 @@
 
 [English](#english) · [中文](#中文) · [How to contribute](CONTRIBUTING.md) · [Creative workflow](docs/creative-workflow.md) · [Directing concepts](docs/directing-concepts.md)
 
-> **Community preparation / 社区筹备：** This is a standalone collaboration collection under preparation. It is not a distribution of the commercial application's source code or an announcement that a hosted service is available. Publication and any changes to material permissions require maintainer approval.
+> **Community edition / 社区交流版：** An independent collection of creative guides, original examples and templates. It does not distribute application code, proprietary protocols, executable tools or a hosted service.
 
 ## English
 
@@ -30,7 +30,7 @@ Idea → Brief → Director's Plan → Storyboard → Model Instructions
 | Cross-model instructions | Adapting a shared plan to different tools responsibly |
 | Review and learning | Evidence-based feedback, revision and reusable creative patterns |
 
-See [the workflow guide](docs/creative-workflow.md), [directing concepts](docs/directing-concepts.md), the [creative brief template](templates/creative-brief.md), [scene planning template](templates/scene-plan.md), [storyboard template](templates/storyboard.md), and [review checklist](templates/review-checklist.md). Start with the [illustrative short-film example](examples/first-light.md).
+See [the workflow guide](docs/creative-workflow.md), [directing concepts](docs/directing-concepts.md), the [creative brief template](templates/creative-brief.md), [scene planning template](templates/scene-plan.md), [storyboard template](templates/storyboard.md), and [review checklist](templates/review-checklist.md). Start with the [illustrative short-film example](examples/first-light.md), then explore [Quiet Tea](examples/quiet-tea.md) and [From Seed to Leaf](examples/seed-to-leaf.md). The [community scene-plan reference](docs/community-scene-plan.md) provides a human-readable, model-neutral format for exchanging plans.
 
 ## 中文
 
@@ -46,14 +46,14 @@ StoryCraft Community 面向对 AI 视频编导与创作感兴趣的编剧、导�
 
 ### 交流合作 / Collaboration
 
-参阅 [交流与贡献指南](CONTRIBUTING.md)。欢迎原创案例、问题、方法论、创作模板和经验证的实验反馈；请勿分享第三方未获授权素材、客户信息、未公开工作或凭证。公共讨论渠道在完成发布审批后开放。
+参阅 [交流与贡献指南](CONTRIBUTING.md)。欢迎原创案例、问题、方法论、创作模板和经验证的实验反馈；请勿分享第三方未获授权素材、客户信息、未公开工作或凭证。欢迎通过仓库的 Issues 提出可执行的改进建议，通过 Discussions 分享创作思路、实验与合作意向；提交前请核对授权与隐私。
 
-See [contribution guidance](CONTRIBUTING.md) and [responsible creation](docs/responsible-creation.md).
+See [contribution guidance](CONTRIBUTING.md), [responsible creation](docs/responsible-creation.md), [community roadmap](docs/community-roadmap.md) and the [code of conduct](CODE_OF_CONDUCT.md).
 
 ## Permission / 权利声明
 
-Copyright © 2026 CITY BYSON PTY LTD. See [NOTICE](NOTICE.md). This collection does not include or license the proprietary application code. An open-source or open-content license has not been granted by this repository; permission decisions remain with the rights holder.
+Copyright © 2026–2027 CITY BYSON PTY LTD. Repository-maintained educational documents, templates and written examples are licensed under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/). See [LICENSE](LICENSE.md) and [NOTICE](NOTICE.md). This is a noncommercial sharing license for content, not an open-source software license.
 
-本仓为创作交流资料集合，不包含或授予原商业应用源码许可，也不代表已批准任何开源或开放内容许可。
+本仓原创文档、模板与文字示例按 CC BY-NC 4.0 许可共享与改编，须署名并注明修改、限非商业使用。商业使用须另行取得权利人授权；原商业应用源码、专有协议实现和工具均不在发布范围。
 
 **Let's explore the future of AI-assisted video creation together.**
