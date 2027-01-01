@@ -4,7 +4,7 @@
 **From creative intent to coherent, reusable video assets.**  
 从创作意图出发，共同探索可编辑、可复盘、可复用的 AI 视频编导工作流。
 
-[English](#english) · [中文](#中文) · [How to contribute](CONTRIBUTING.md) · [Creative workflow](docs/creative-workflow.md) · [Directing concepts](docs/directing-concepts.md)
+[English](#english) · [中文](#中文) · [How to contribute](CONTRIBUTING.md) · [Creative workflow](docs/creative-workflow.md) · [Directing concepts](docs/directing-concepts.md) · [Contact / 联系](mailto:andy@citybyson.com)
 
 > **Community edition / 社区交流版：** An independent collection of creative guides, original examples and templates. It does not distribute application code, proprietary protocols, executable tools or a hosted service.
 
@@ -46,7 +46,13 @@ StoryCraft Community 面向对 AI 视频编导与创作感兴趣的编剧、导�
 
 ### 交流合作 / Collaboration
 
-参阅 [交流与贡献指南](CONTRIBUTING.md)。欢迎原创案例、问题、方法论、创作模板和经验证的实验反馈；请勿分享第三方未获授权素材、客户信息、未公开工作或凭证。欢迎通过仓库的 Issues 提出可执行的改进建议，通过 Discussions 分享创作思路、实验与合作意向；提交前请核对授权与隐私。
+参阅 [交流与贡献指南](CONTRIBUTING.md)。欢迎原创案例、问题、方法论、创作模板和经验证的实验反馈；请勿分享第三方未获授权素材、客户信息、未公开工作或凭证。欢迎通过仓库的 [Issues](https://github.com/City-Byson/StoryCraft-Community/issues) 提出可执行的改进建议，通过 [Discussions](https://github.com/City-Byson/StoryCraft-Community/discussions) 分享创作思路、实验与合作意向；提交前请核对授权与隐私。
+
+**Contact for discussion and collaboration / 探讨与合作邮箱：** [andy@citybyson.com](mailto:andy@citybyson.com)
+
+We welcome conversations about AI-assisted video directing, creative workflows, storytelling, research exchanges and potential collaborations. Please briefly introduce yourself, your area of interest and the collaboration you would like to explore.
+
+欢迎 AI 视频编导、创作流程、故事叙事、技术研究及项目共创方面的交流与合作。来信可简要说明您的相关背景、研究兴趣及合作方向。
 
 See [contribution guidance](CONTRIBUTING.md), [responsible creation](docs/responsible-creation.md), [community roadmap](docs/community-roadmap.md) and the [code of conduct](CODE_OF_CONDUCT.md).
 
